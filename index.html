@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gourmet Cafe</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body { font-family: 'Montserrat', sans-serif; background-color:#1b1b1b; color:#fff; }
+    
+    a { text-decoration: none; }
+    
+    /* Header / Hero */
+    header {
+        position: relative;
+        background: url('https://images.unsplash.com/photo-1606756791215-61f5c7c2d885?auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+        height: 100vh;
+        display: flex; flex-direction: column; justify-content: center; align-items: center;
+        text-align: center;
+    }
+    header::after {
+        content: "";
+        position: absolute;
+        top:0; left:0; width:100%; height:100%;
+        background: rgba(0,0,0,0.6);
+    }
+    header h1, header p {
+        position: relative; z-index:1;
+    }
+    header h1 { font-size:4em; color:#ffd700; margin-bottom:10px; }
+    header p { font-size:1.5em; color:#f5f5f5; margin-bottom:20px; }
+    .btn-hero {
+        padding:15px 40px; background:#ffd700; color:#1b1b1b; font-weight:700; border-radius:30px;
+        transition: 0.3s;
+    }
+    .btn-hero:hover { background:#e6c200; }
+
+    /* Navigation */
+    nav {
+        position: fixed; top:0; width:100%; background:rgba(0,0,0,0.85); display:flex; justify-content:center; gap:30px; padding:15px 0; z-index:10;
+    }
+    nav a { color:#ffd700; font-weight:600; transition:0.3s; }
+    nav a:hover { color:#f5f5f5; }
+
+    /* Sections */
+    section { padding:80px 20px; text-align:center; }
+    section h2 { font-size:2.5em; margin-bottom:20px; color:#ffd700; }
+
+    /* About */
+    #about p { max-width:700px; margin:auto; font-size:1.1em; line-height:1.6; color:#ccc; }
+
+    /* Menu */
+    .menu-container { display:flex; flex-wrap:wrap; justify-content:center; gap:30px; margin-top:40px; }
+    .menu-item {
+        background:#2b2b2b; border-radius:20px; overflow:hidden; width:250px;
+        box-shadow:0 10px 20px rgba(0,0,0,0.7); transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .menu-item:hover { transform: translateY(-10px); box-shadow:0 20px 30px rgba(0,0,0,0.9); }
+    .menu-item img { width:100%; height:180px; object-fit:cover; }
+    .menu-item h3 { margin:15px 0 5px; color:#ffd700; }
+    .menu-item p { margin-bottom:15px; color:#ccc; font-weight:600; }
+
+    /* Gallery */
+    .gallery { display:flex; flex-wrap:wrap; gap:15px; justify-content:center; margin-top:40px; }
+    .gallery img { width:300px; height:200px; object-fit:cover; border-radius:15px; transition: transform 0.3s; }
+    .gallery img:hover { transform: scale(1.05); }
+
+    /* Contact Form */
+    form { max-width:500px; margin:auto; display:flex; flex-direction:column; gap:15px; }
+    input, textarea { padding:12px; border:none; border-radius:10px; font-size:1em; }
+    button { padding:12px; border:none; border-radius:30px; background:#ffd700; color:#1b1b1b; font-weight:700; cursor:pointer; transition:0.3s; }
+    button:hover { background:#e6c200; }
+
+    /* Footer */
+    footer { background:#111; color:#ccc; padding:30px 0; text-align:center; margin-top:40px; }
+    /* Locations */
+.location-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+.location-item {
+    background:#2b2b2b; 
+    border-radius:20px; 
+    width:250px; 
+    padding:15px; 
+    text-align:center; 
+    box-shadow:0 10px 20px rgba(0,0,0,0.6);
+    transition: transform 0.3s;
+}
+.location-item:hover {
+    transform: translateY(-10px);
+}
+.location-item img {
+    width:100%; 
+    height:160px; 
+    object-fit:cover; 
+    border-radius:15px;
+}
+.location-item h3 {
+    color:#ffd700; 
+    margin:10px 0 5px;
+}
+.location-item p {
+    color:#ccc; 
+    font-size:0.95em;
+}
+
+</style>
+</head>
+<body>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header id="home">
+    <h1><i>gustaso!</i> Cafe</h1>
+    <p>Delicious Burgers, Fries & Premium Coffee</p>
+    <a href="#menu" class="btn-hero">Explore Menu</a>
+</header>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p> gustaso! Cafe offers a premium dining experience with handcrafted burgers, crispy fries, and freshly brewed coffee. Our ambiance combines elegance and comfort for a perfect visit every time.</p>
+</section>
+
+<section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-container">
+        <div class="menu-item">
+            <img src="https://www.spendwithpennies.com/wp-content/uploads/2019/05/Classic-Burger-SpendWithPennies_-2.jpg" alt="Burger">
+            <h3>Classic Burger</h3>
+            <p>600</p>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=400&q=80" alt="Fries">
+            <h3>Golden Fries</h3>
+            <p>400</p>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=400&q=80" alt="Coffee">
+            <h3>Premium Coffee</h3>
+            <p>400</p>
+        </div>
+        <div class="menu-item">
+            <img src="https://ninospizzabrooklyn.com/wp-content/uploads/2019/09/blog_09.jpg" alt="Cheese Burger">
+            <h3>black Burger</h3>
+            <p>750</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+        <img src="https://i.pinimg.com/originals/30/be/ba/30beba15c1cfd2e1243b47e9ecd1dee4.jpg" alt="Coffee">
+        <img src="https://i.pinimg.com/originals/34/b2/02/34b2024102395d7dd9f93f2b8d07415b.jpg" alt="pizza">
+        <img src="https://static.vecteezy.com/system/resources/previews/002/821/087/non_2x/a-plate-of-french-fries-photo.jpg" alt="Fries">
+        <img src="https://i.pinimg.com/736x/4b/1e/4c/4b1e4c6c9cf83af946053c5b1eb28a00--dirt-cake-recipes-oreo-dessert-recipes.jpg" alt="Dessert">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+<script>
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e){
+        e.preventDefault();
+        alert('Thank you! We will contact you soon.');
+        form.reset();
+    });
+</script>
+<section id="locations">
+    <h2>Our Prime Locations</h2>
+    <div class="location-container">
+        <div class="location-item">
+            <img src="https://img.freepik.com/premium-photo/kingdom-saudi-arabia-landscape-night-riyadh-tower-kingdom-center-kingdom-tower-riyadh-skyline-riyadh-night_1028938-522925.jpg" alt="Riyadh">
+            <h3>Riyadh</h3>
+            <p>Kingdom Centre, Olaya District</p>
+        </div>
+        <div class="location-item">
+            <img src="https://c8.alamy.com/comp/2MC86GE/jeddah-saudi-arabia-cityescape-a-beautiful-view-for-jeddah-city-from-top-2MC86GE.jpg" alt="Jeddah">
+            <h3>Jeddah</h3>
+            <p>Corniche Area, Al-Balad</p>
+        </div>
+        <div class="location-item">
+            <img src="https://www.salamair.com/images/citypairing/Things_to_do_DAM___Dammam_new_corniche-.jpg" alt="Dammam">
+            <h3>Dammam</h3>
+            <p>King Fahd Road, Premium Towers</p>
+        </div>
+        <div class="location-item">
+            <img src="https://www.remotelands.com/storage/media/5864/conversions/b220510001-banner-size.jpg" alt="Dammam">
+            <h3>abha</h3>
+            <p>abha mall</p>
+        </div>
+    </div>
+</section>
+<footer>
+    <p>&copy;<i>gustaso!!</i> All Rights Reserved.</p>
+</footer>
+</body>
+</html>
